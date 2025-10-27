@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name" translatable="false">Photo Gallery</string>
+    <string name="grid_view" translatable="false">Grid View</string>
+    <string name="gallery_view" translatable="false">Gallery View</string>
+    <string name="permission_denied" translatable="false">Quyền truy cập ảnh bị từ chối</string>
+    <string name="grant_permission" translatable="false">Cấp quyền</string>
+    <string name="no_images_found" translatable="false">Không tìm thấy ảnh nào</string>
+    <string name="slideshow" translatable="false">Slideshow</string>
+    <string name="stop_slideshow" translatable="false">Dừng Slideshow</string>
+    <string name="share" translatable="false">Chia sẻ</string>
+    <string name="delete" translatable="false">Xóa</string>
+    <string name="close" translatable="false">Đóng</string>
+</resources>
